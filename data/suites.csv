@@ -1,31 +1,31 @@
 "Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
-"passed","Thu Dec 10 16:09:35 UTC 2026","Thu Dec 10 16:09:37 UTC 2026","1318","","Checkout flow","","Add multiple items, verify checkout overview list contains all items","","Add multiple items, verify checkout overview list contains all items","  As a user
+"passed","Fri Dec 11 17:22:47 UTC 2026","Fri Dec 11 17:22:48 UTC 2026","1054","","Shopping cart","","Add multiple items, verify all are present","","Add multiple items, verify all are present","  As a user
+  I want to add products to the shopping cart
+  So that I can review my selections before checkout"
+"passed","Fri Dec 11 17:22:22 UTC 2026","Fri Dec 11 17:22:36 UTC 2026","13907","","Checkout flow","","Add a product to the shopping cart, proceed to checkout and verify the checkout process","","Add a product to the shopping cart, proceed to checkout and verify the checkout process","  As a user
   I want to add products to the shopping cart, remove them and verify the cart contents
   So that I can manage my shopping cart effectively"
-"passed","Thu Dec 10 16:09:49 UTC 2026","Thu Dec 10 16:09:50 UTC 2026","803","","Sorting Items","","Sort products by name Z to A","","Sort products by name Z to A","  As a user
+"passed","Fri Dec 11 17:22:36 UTC 2026","Fri Dec 11 17:22:38 UTC 2026","1526","","Checkout flow","","Add multiple items, verify checkout overview list contains all items","","Add multiple items, verify checkout overview list contains all items","  As a user
+  I want to add products to the shopping cart, remove them and verify the cart contents
+  So that I can manage my shopping cart effectively"
+"passed","Fri Dec 11 17:22:38 UTC 2026","Fri Dec 11 17:22:39 UTC 2026","1326","","Checkout flow","","Add multiple items, and verify price is correctly calculated","","Add multiple items, and verify price is correctly calculated","  As a user
+  I want to add products to the shopping cart, remove them and verify the cart contents
+  So that I can manage my shopping cart effectively"
+"passed","Fri Dec 11 17:22:48 UTC 2026","Fri Dec 11 17:22:49 UTC 2026","1108","","Shopping cart","","Remove one item out of several","","Remove one item out of several","  As a user
+  I want to add products to the shopping cart
+  So that I can review my selections before checkout"
+"passed","Fri Dec 11 17:22:46 UTC 2026","Fri Dec 11 17:22:47 UTC 2026","1004","","Shopping cart","","Add a product to the shopping cart, remove it and verify","","Add a product to the shopping cart, remove it and verify","  As a user
+  I want to add products to the shopping cart
+  So that I can review my selections before checkout"
+"passed","Fri Dec 11 17:22:51 UTC 2026","Fri Dec 11 17:22:52 UTC 2026","1114","","Sorting Items","","Sort products by name Z to A","","Sort products by name Z to A","  As a user
   I want to sort items on the Sauce Demo website
   So that I can find products based on my preferences"
-"passed","Thu Dec 10 16:09:47 UTC 2026","Thu Dec 10 16:09:48 UTC 2026","922","","Shopping cart","","Remove all items one by one","","Remove all items one by one","  As a user
+"passed","Fri Dec 11 17:22:49 UTC 2026","Fri Dec 11 17:22:50 UTC 2026","1051","","Shopping cart","","Remove all items one by one","","Remove all items one by one","  As a user
   I want to add products to the shopping cart
   So that I can review my selections before checkout"
-"passed","Thu Dec 10 16:09:21 UTC 2026","Thu Dec 10 16:09:35 UTC 2026","14029","","Checkout flow","","Add a product to the shopping cart, proceed to checkout and verify the checkout process","","Add a product to the shopping cart, proceed to checkout and verify the checkout process","  As a user
-  I want to add products to the shopping cart, remove them and verify the cart contents
-  So that I can manage my shopping cart effectively"
-"broken","Thu Dec 10 16:09:37 UTC 2026","Thu Dec 10 16:09:38 UTC 2026","1211","","Checkout flow","","Add multiple items, and verify price is correctly calculated","","Add multiple items, and verify price is correctly calculated","  As a user
-  I want to add products to the shopping cart, remove them and verify the cart contents
-  So that I can manage my shopping cart effectively"
-"passed","Thu Dec 10 16:09:48 UTC 2026","Thu Dec 10 16:09:49 UTC 2026","1428","","Shopping cart","","Remove then re-add same item, no duplicate","","Remove then re-add same item, no duplicate","  As a user
+"passed","Fri Dec 11 17:22:50 UTC 2026","Fri Dec 11 17:22:51 UTC 2026","1011","","Shopping cart","","Remove then re-add same item, no duplicate","","Remove then re-add same item, no duplicate","  As a user
   I want to add products to the shopping cart
   So that I can review my selections before checkout"
-"passed","Thu Dec 10 16:09:38 UTC 2026","Thu Dec 10 16:09:44 UTC 2026","6290","","Open Sauce Demo","","Login with invalid credentials from CSV","","Login with invalid credentials from CSV","  As a user
+"passed","Fri Dec 11 17:22:39 UTC 2026","Fri Dec 11 17:22:46 UTC 2026","6565","","Open Sauce Demo","","Login with invalid credentials from CSV","","Login with invalid credentials from CSV","  As a user
   I want to open the Sauce Demo website
   So that I can access the products and make purchases"
-"passed","Thu Dec 10 16:09:46 UTC 2026","Thu Dec 10 16:09:47 UTC 2026","979","","Shopping cart","","Remove one item out of several","","Remove one item out of several","  As a user
-  I want to add products to the shopping cart
-  So that I can review my selections before checkout"
-"passed","Thu Dec 10 16:09:45 UTC 2026","Thu Dec 10 16:09:46 UTC 2026","932","","Shopping cart","","Add multiple items, verify all are present","","Add multiple items, verify all are present","  As a user
-  I want to add products to the shopping cart
-  So that I can review my selections before checkout"
-"passed","Thu Dec 10 16:09:44 UTC 2026","Thu Dec 10 16:09:45 UTC 2026","880","","Shopping cart","","Add a product to the shopping cart, remove it and verify","","Add a product to the shopping cart, remove it and verify","  As a user
-  I want to add products to the shopping cart
-  So that I can review my selections before checkout"
